@@ -17,5 +17,4 @@ public class Home {
         return student;
 
     }
-
 }
