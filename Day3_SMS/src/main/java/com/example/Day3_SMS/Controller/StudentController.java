@@ -3,6 +3,7 @@ package com.example.Day3_SMS.Controller;
 
 import com.example.Day3_SMS.Model.StudentModel;
 import com.example.Day3_SMS.Service.StudentService;
+import jakarta.validation.Valid;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -19,7 +20,7 @@ public class StudentController {
 
     // create function api
     @PostMapping ("add-student/")
-    public StudentModel addstudent(@RequestBody StudentModel student){
+    public StudentModel addstudent( @Valid @RequestBody StudentModel student){
         return service.addstudent(student);
     }
 
